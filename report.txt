@@ -1,0 +1,17 @@
+======================================
+   STUDENT PERFORMANCE REPORT
+======================================
+
+Underperforming Students (Marks < 12):
+--------------------------------------
+Name: Sara       | Marks: 10
+Name: Ahmed      | Marks: 8
+Name: Zain       | Marks: 11
+Name: Usman      | Marks: 9
+Name: Bilal      | Marks: 6
+
+Invalid Email Addresses:
+--------------------------------------
+Name: Sara       | Email: sara#gmail.com
+Name: Fatima     | Email: fatima@gmail
+Name: Ayesha     | Email: ayesha.gmail.com
